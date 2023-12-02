@@ -1,6 +1,6 @@
 Google provides two services close to each other: Calendar and Tasks. Our app has access to both, that is why it is important to understand differences between them.
 
-<img src="https://github.com/day-by-day-calendar/feedback/blob/main/wiki.assets/image12.png" width=30% height=30%>
+<img src="https://github.com/day-by-day-calendar/feedback/blob/main/wiki.assets/image12.png" width=40% height=40%>
 
 Calendar service lets you plan events, invite guests and set reminders. The event has a date or date interval, start/end time. When creating an event you give it a name, you also can provide some details in notes, invite other participants, set one or several reminders. You can unite several events logically by attaching them to different calendars. For example, create Work Calendar and Personal Calendar. When creating a new event, attach it to any Calendar. You can create as many calendars as you want (in online Google Calendar).
 
