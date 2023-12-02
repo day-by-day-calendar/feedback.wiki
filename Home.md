@@ -1,6 +1,7 @@
 # FAQ
 
 * [How does Day by Day differ from other suchlike time management apps?](https://github.com/day-by-day-calendar/feedback/wiki/How-does-Day-by-Day-differ-from-other-suchlike-time-management-apps)
+* [Tasks and Events. What is the difference?](https://github.com/day-by-day-calendar/feedback/wiki/Tasks-and-Events-What-is-the-difference)
 
 # Known Issues
 
