@@ -1,3 +1,7 @@
+# FAQ
+
+* [How does Day by Day differ from other suchlike time management apps?](https://github.com/day-by-day-calendar/feedback/wiki/How-does-Day-by-Day-differ-from-other-suchlike-time-management-apps)
+
 # Known Issues
 
 * [Cannot give the permissions (Android 14)](https://github.com/day-by-day-calendar/feedback/wiki/Cannot-give-permissions-(Android-14))
