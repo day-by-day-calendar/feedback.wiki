@@ -7,6 +7,7 @@
 * [I installed the app and want to set a widget on the screen and cannot find it in the list](https://github.com/day-by-day-calendar/feedback/wiki/I-installed-the-app-and-want-to-set-a-widget-on-the-screen-and-cannot-find-it-in-the-list)
 * [Why does every event have two notifications – one from Day by Day app, the other from a default calendar?](https://github.com/day-by-day-calendar/feedback/wiki/Why-does-every-event-have-two-notifications-%E2%80%93-one-from-Day-by-Day-app,-the-other-from-a-default-calendar%3F)
 * [Why do some contacts have double birthdays?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-some-contacts-have-double-birthdays%3F)
+* [The app doesn't sync properly](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly)
 
 # Known Issues
 
