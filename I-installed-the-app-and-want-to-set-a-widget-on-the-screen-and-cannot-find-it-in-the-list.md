@@ -1,0 +1,1 @@
+It happens to some devices and is caused by incorrect launcher performance (e.g. HTC Sense). The easiest solution would be to restart your device. Widget will be visible in the list after restart. Or you can stop the launcher app. As a rule, it will restart automatically.
