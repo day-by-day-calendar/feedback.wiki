@@ -5,6 +5,7 @@
 * [In what case should I make a new task? In what case should I make a new event?](https://github.com/day-by-day-calendar/feedback/wiki/In-what-case-should-I-make-a-new-task%3F-In-what-case-should-I-make-a-new-event%3F)
 * [Right sliding menu and profiles](https://github.com/day-by-day-calendar/feedback/wiki/Right-sliding-menu-and-profiles)
 * [I installed the app and want to set a widget on the screen and cannot find it in the list](https://github.com/day-by-day-calendar/feedback/wiki/I-installed-the-app-and-want-to-set-a-widget-on-the-screen-and-cannot-find-it-in-the-list)
+* [Why does every event have two notifications – one from Day by Day app, the other from a default calendar?](https://github.com/day-by-day-calendar/feedback/wiki/Why-does-every-event-have-two-notifications-%E2%80%93-one-from-Day-by-Day-app,-the-other-from-a-default-calendar%3F)
 
 # Known Issues
 
