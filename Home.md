@@ -4,6 +4,7 @@
 * [Tasks and Events. What is the difference?](https://github.com/day-by-day-calendar/feedback/wiki/Tasks-and-Events.-What-is-the-difference%3F)
 * [In what case should I make a new task? In what case should I make a new event?](https://github.com/day-by-day-calendar/feedback/wiki/In-what-case-should-I-make-a-new-task%3F-In-what-case-should-I-make-a-new-event%3F)
 * [Right sliding menu and profiles](https://github.com/day-by-day-calendar/feedback/wiki/Right-sliding-menu-and-profiles)
+* [I installed the app and want to set a widget on the screen and cannot find it in the list](https://github.com/day-by-day-calendar/feedback/wiki/I-installed-the-app-and-want-to-set-a-widget-on-the-screen-and-cannot-find-it-in-the-list)
 
 # Known Issues
 
