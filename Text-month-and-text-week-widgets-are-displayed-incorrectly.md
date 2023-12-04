@@ -9,3 +9,7 @@ At the moment we’re aware of the incorrect performance of the following launch
 * ZenUI (version 1.2.0.140918_6. Unfortunately, we couldn’t check it. Most probably it has to do only with ASUS devices)
 
 Solution –﻿ we informed developers of the launchers (except Lenovo Launcher - couldn't find the way to contact them), but we don’t know when the bug will be fixed. Please, change the launcher until launcher developers fix the bug.
+
+# See Also
+
+* [Recommended Launchers](https://github.com/day-by-day-calendar/feedback/wiki/Recommended-Launchers)
