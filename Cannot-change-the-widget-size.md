@@ -1,0 +1,1 @@
+Tap long on the widget till it gets highlighted, then stretch it with your fingers according to the size you need.
