@@ -7,3 +7,5 @@
   <img src="https://github.com/day-by-day-calendar/feedback/blob/main/wiki.assets/image19.png" width=25% height=25% hspace="20">
   <img src="https://github.com/day-by-day-calendar/feedback/blob/main/wiki.assets/image7.png" width=25% height=25% hspace="20">
 </p>
+
+Also, you should check [sync settings](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly) in the right sliding menu.
