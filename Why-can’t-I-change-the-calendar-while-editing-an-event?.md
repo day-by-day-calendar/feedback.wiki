@@ -1,0 +1,1 @@
+Standard calendar doesn’t have such an option, so there will be no synchronization of such an event. If Google makes up this feature, we’ll make it possible as well.
