@@ -17,3 +17,4 @@
 * [Cannot change the widget size](https://github.com/day-by-day-calendar/feedback/wiki/Cannot-change-the-widget-size)
 * [Why can’t I change the calendar while editing an event?](https://github.com/day-by-day-calendar/feedback/wiki/Why-can%E2%80%99t-I-change-the-calendar-while-editing-an-event%3F)
 * [Why do tasks sync one-way?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-tasks-sync-one%E2%80%90way%3F)
+* [How to integrate Tasker?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-integrate-Tasker%3F)
