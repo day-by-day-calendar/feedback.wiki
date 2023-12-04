@@ -15,3 +15,4 @@
 * [How can I create a new task list?](https://github.com/day-by-day-calendar/feedback/wiki/How-can-I-create-a-new-task-list%3F)
 * [How to differentiate between birthdays, tasks and events in text month view?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-differentiate-between-birthdays,-tasks-and-events-in-text-month-view%3F)
 * [Cannot change the widget size](https://github.com/day-by-day-calendar/feedback/wiki/Cannot-change-the-widget-size)
+* [Why can’t I change the calendar while editing an event?](https://github.com/day-by-day-calendar/feedback/wiki/Why-can%E2%80%99t-I-change-the-calendar-while-editing-an-event%3F)
