@@ -9,6 +9,7 @@
 * [Why do some contacts have double birthdays?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-some-contacts-have-double-birthdays%3F)
 * [The app doesn't sync properly](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly)
 * [Reminder doesn’t go off](https://github.com/day-by-day-calendar/feedback/wiki/Reminder-doesn%E2%80%99t-go-off)
+* [Recurring tasks disappear](https://github.com/day-by-day-calendar/feedback/wiki/Recurring-tasks-disappear)
 
 # Known Issues
 
