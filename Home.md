@@ -12,7 +12,3 @@
 * [Recurring tasks disappear](https://github.com/day-by-day-calendar/feedback/wiki/Recurring-tasks-disappear)
 * [Widget disappears from my Samsung Galaxy after every update](https://github.com/day-by-day-calendar/feedback/wiki/Widget-disappears-from-my-Samsung-Galaxy-after-every-update)
 * [Text month and text week widgets are displayed incorrectly](https://github.com/day-by-day-calendar/feedback/wiki/Text-month-and-text-week-widgets-are-displayed-incorrectly)
-
-# Known Issues
-
-* [Cannot give the permissions (Android 14)](https://github.com/day-by-day-calendar/feedback/wiki/Cannot-give-permissions-(Android-14))
