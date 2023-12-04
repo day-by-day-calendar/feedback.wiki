@@ -4,3 +4,4 @@ Although the same might happen to non-Samsung devices. Most probably it's caused
 # See Also
 
 * [Recommended Launchers](https://github.com/day-by-day-calendar/feedback/wiki/Recommended-Launchers)
+* [Text month and text week widgets are displayed incorrectly](https://github.com/day-by-day-calendar/feedback/wiki/Text-month-and-text-week-widgets-are-displayed-incorrectly)
