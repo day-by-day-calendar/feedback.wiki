@@ -13,3 +13,4 @@
 * [Widget disappears from my Samsung Galaxy after every update](https://github.com/day-by-day-calendar/feedback/wiki/Widget-disappears-from-my-Samsung-Galaxy-after-every-update)
 * [Text month and text week widgets are displayed incorrectly](https://github.com/day-by-day-calendar/feedback/wiki/Text-month-and-text-week-widgets-are-displayed-incorrectly)
 * [How can I create a new task list?](https://github.com/day-by-day-calendar/feedback/wiki/How-can-I-create-a-new-task-list%3F)
+* [How to differentiate between birthdays, tasks and events in text month view?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-differentiate-between-birthdays,-tasks-and-events-in-text-month-view%3F)
