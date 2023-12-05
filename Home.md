@@ -9,13 +9,16 @@
 * [Why do some contacts have double birthdays?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-some-contacts-have-double-birthdays%3F)
 * [The app doesn't sync properly](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly)
 * [Reminder doesn’t go off](https://github.com/day-by-day-calendar/feedback/wiki/Reminder-doesn%E2%80%99t-go-off)
-* [Recurring tasks disappear](https://github.com/day-by-day-calendar/feedback/wiki/Recurring-tasks-disappear)
 * [Widget disappears from my Samsung Galaxy after every update](https://github.com/day-by-day-calendar/feedback/wiki/Widget-disappears-from-my-Samsung-Galaxy-after-every-update)
 * [Text month and text week widgets are displayed incorrectly](https://github.com/day-by-day-calendar/feedback/wiki/Text-month-and-text-week-widgets-are-displayed-incorrectly)
-* [How can I create a new task list?](https://github.com/day-by-day-calendar/feedback/wiki/How-can-I-create-a-new-task-list%3F)
 * [How to differentiate between birthdays, tasks and events in text month view?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-differentiate-between-birthdays,-tasks-and-events-in-text-month-view%3F)
 * [Cannot change the widget size](https://github.com/day-by-day-calendar/feedback/wiki/Cannot-change-the-widget-size)
 * [Why can’t I change the calendar while editing an event?](https://github.com/day-by-day-calendar/feedback/wiki/Why-can%E2%80%99t-I-change-the-calendar-while-editing-an-event%3F)
-* [Why do tasks sync one-way?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-tasks-sync-one%E2%80%90way%3F)
 * [How to integrate Tasker?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-integrate-Tasker%3F)
+
+## Tasks
+
+* [How can I create a new task list?](https://github.com/day-by-day-calendar/feedback/wiki/How-can-I-create-a-new-task-list%3F)
+* [Why do tasks sync one-way?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-tasks-sync-one%E2%80%90way%3F)
 * [How does the app sort tasks?](https://github.com/day-by-day-calendar/feedback/wiki/How-does-the-app-sort-tasks%3F)
+* [Recurring tasks disappear](https://github.com/day-by-day-calendar/feedback/wiki/Recurring-tasks-disappear)
