@@ -1,4 +1,4 @@
-Sometimes, the `This` menu option may be missing for editing and removing events. It happens because these events haven't been synced with the server yet. Please make sure that the device has access to the internet and the synchronization is enabled.
+Sometimes, the `This` menu option may be missing for editing and removing events (only `This and future` and `All` options are available). It happens because these events haven't been synced with the server yet. Please make sure that the device has access to the internet and the synchronization is enabled.
 
 # See Also
 
