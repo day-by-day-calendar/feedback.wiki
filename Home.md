@@ -12,6 +12,7 @@
 * [In what case should I make a new task? In what case should I make a new event?](https://github.com/day-by-day-calendar/feedback/wiki/In-what-case-should-I-make-a-new-task%3F-In-what-case-should-I-make-a-new-event%3F)
 * [How to differentiate between birthdays, tasks and events in text month view?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-differentiate-between-birthdays,-tasks-and-events-in-text-month-view%3F)
 * [Why do some contacts have double birthdays?](https://github.com/day-by-day-calendar/feedback/wiki/Why-do-some-contacts-have-double-birthdays%3F)
+* [How to force the synchronization process?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-force-the-synchronization-process%3F)
 
 ## Events
 
