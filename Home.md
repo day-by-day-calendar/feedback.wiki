@@ -5,6 +5,7 @@
 * [The app doesn't sync properly](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly)
 * [Reminder doesn’t go off](https://github.com/day-by-day-calendar/feedback/wiki/Reminder-doesn%E2%80%99t-go-off)
 * [How to integrate Tasker?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-integrate-Tasker%3F)
+* [How to open a day that is far away?](https://github.com/day-by-day-calendar/feedback/wiki/How-to-open-a-day-that-is-far-away%3F)
 
 ## Events, Tasks, and Anniversaries
 
