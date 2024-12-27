@@ -1,6 +1,5 @@
 # FAQ
 
-* [How to buy me a coffee ☕ ?](https://www.buymeacoffee.com/daybydaycalendar)
 * [How does Day by Day differ from other suchlike time management apps?](https://github.com/day-by-day-calendar/feedback/wiki/How-does-Day-by-Day-differ-from-other-suchlike-time-management-apps)
 * [Right sliding menu and profiles](https://github.com/day-by-day-calendar/feedback/wiki/Right-sliding-menu-and-profiles)
 * [The app doesn't sync properly](https://github.com/day-by-day-calendar/feedback/wiki/The-app-doesn't-sync-properly)
